@@ -652,7 +652,7 @@
 	  "gemc/5.14 coatjava/13.0.0"
 	]
   },
-  "rgd-fall23_LD2SolUps": {
+  "rgd-fall23_LD2Solfoilup": {
 	"software_versions": [
 	  "gemc/6.1 coatjava/14.1.2"
 	],
@@ -737,7 +737,7 @@
 	  }
 	}
   },
-  "rgd-fall23_SolDowns": {
+  "rgd-fall23_Solfoildown": {
 	"software_versions": [
 	  "gemc/6.1 coatjava/14.1.2"
 	],
