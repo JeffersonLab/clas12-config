@@ -1,0 +1,23 @@
+# No electron-trigger requirement. Require p, pi-, K- tracks in the event.
+# Require the proton and pi- in FD; allow additional particles in FD and CD.
+io-services:
+  reader:
+    class: org.jlab.jnp.grapes.io.HipoFrameReader
+    name: HipoFrameReader
+  writer:
+    class: org.jlab.jnp.grapes.io.HipoFrameWriter
+    name: HipoFrameWriter
+services:
+  - class: org.jlab.jnp.grapes.services.GenericWagon
+    name: OMEGA
+configuration:
+  io-services:
+    writer:
+      compression: 2
+  services:
+    OMEGA:
+      id: 29
+      filter: "2212:-211:-321:X+:X-:Xn"
+      forward: "2212:-211:X+:X-:Xn"
+mime-types:
+  - binary/data-hipo-frame
