@@ -36,7 +36,7 @@
 
 
 	<!-- beam conditions: downstream foils z pos is -3.0cm; per-run position set in setup.json -->
-	<option name="BEAM_P"   value="e-, 10.6*GeV, 0.0*deg, 0*deg"/>
+	<option name="BEAM_P"   value="e-, 10.54*GeV, 0.0*deg, 0*deg"/>
 	<option name="BEAM_V"    value="(0, 0, -3.0)cm"/>
 	<option name="SPREAD_V"  value="(0.0, 2.5)cm"/>
 
@@ -70,7 +70,7 @@
 	<!--  Scale accordingly for different target / luminosity  -->
 	<!--
 	<option name="LUMI_EVENT"     value="124000, 248.5*ns, 2.004*ns" />
-	<option name="LUMI_P"         value="e-, 10.6*GeV, 0*deg, 0*deg" />
+	<option name="LUMI_P"         value="e-, 10.54*GeV, 0*deg, 0*deg" />
 	<option name="LUMI_V"         value="(0.0, 0.0, -10)cm" />
 	<option name="LUMI_SPREAD_V"  value="(0.03, 0.03)cm" />
 	-->
