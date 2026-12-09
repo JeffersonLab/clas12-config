@@ -35,9 +35,9 @@
 	<option name="HALL_FIELD"  value="Symm_solenoid_r601_phi1_z1201_13June2018:Full_torus_r251_phi181_z251_25Jan2021"/>
 
 
-	<!-- beam conditions: LD2 target z pos is -5.5cm, upstream foils are -8.0cm; per-run position set in setup.json -->
+	<!-- beam conditions: downstream foils z pos is -3.0cm; per-run position set in setup.json -->
 	<option name="BEAM_P"   value="e-, 10.54*GeV, 0.0*deg, 0*deg"/>
-	<option name="BEAM_V"    value="(0, 0, -5.5)cm"/>
+	<option name="BEAM_V"    value="(0, 0, -3.0)cm"/>
 	<option name="SPREAD_V"  value="(0.0, 2.5)cm"/>
 
 	<option name="SAVE_ALL_MOTHERS" value="1"/>
