@@ -327,6 +327,8 @@
   "highlumi_stage1": {
 	"tor-1.00_sol-1.00": [
 	],
+	"tor+1.00_sol-1.00": [
+	],
 	"raster": [
 	  "0.0*cm, 0.0*cm"
 	],
@@ -342,6 +344,8 @@
   },
   "highlumi_stage2": {
 	"tor-1.00_sol-1.00": [
+	],
+	"tor+1.00_sol-1.00": [
 	],
 	"raster": [
 	  "0.0*cm, 0.0*cm"
