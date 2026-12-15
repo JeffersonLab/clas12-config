@@ -54,7 +54,7 @@
 	<option name="BEAM_V"    value="(0, 0, -3)cm"/>
 	<option name="SPREAD_V"  value="(0.0, 2.5)cm"/>
 
-	<option name="SAVE_ALL_MOTHERS" value="0"/>
+	<option name="SAVE_ALL_MOTHERS" value="1"/>
 	<option name="RECORD_OPTICALPHOTONS"   value="1"/>
  	<option name="SKIPREJECTEDHITS"    value="1" />
 
