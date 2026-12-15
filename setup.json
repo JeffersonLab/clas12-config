@@ -656,7 +656,7 @@
 	  "gemc/5.14 coatjava/13.0.0"
 	]
   },
-  "rgd_fall2023": {
+  "rgd_fall2023_liq_sol-up": {
 	"software_versions": [
 	  "gemc/6.1 coatjava/14.1.2"
 	],
@@ -668,7 +668,7 @@
 		"beam_energy": "10547.3",
 		"torus": "-1.00",
 		"solenoid": "-1.00",
-		"z-position": "-5.5*cm, 0.0*cm",
+		"z-position": "-5.5*cm, 2.5*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "50nAAvg_10540MeV",
@@ -681,7 +681,7 @@
 		"beam_energy": "10547.3",
 		"torus": "+1.00",
 		"solenoid": "-1.00",
-		"z-position": "-5.5*cm, 0.0*cm",
+		"z-position": "-5.5*cm, 2.5*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "60nAAvg_10540MeV",
@@ -694,7 +694,7 @@
 		"beam_energy": "10547.3",
 		"torus": "-1.00",
 		"solenoid": "-1.00",
-		"z-position": "-8.0*cm, 0.0*cm",
+		"z-position": "-8.0*cm, 0.1*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "50nAAvg_10540MeV",
@@ -707,7 +707,7 @@
 		"beam_energy": "10547.3",
 		"torus": "-1.00",
 		"solenoid": "-1.00",
-		"z-position": "-8.0*cm, 0.0*cm",
+		"z-position": "-8.0*cm, 0.00465*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "130nAAvg_10540MeV",
@@ -720,7 +720,7 @@
 		"beam_energy": "10532.2",
 		"torus": "+1.00",
 		"solenoid": "-1.00",
-		"z-position": "-8.0*cm, 0.0*cm",
+		"z-position": "-8.0*cm, 0.1*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "50nAAvg_10540MeV",
@@ -733,7 +733,7 @@
 		"beam_energy": "10532.2",
 		"torus": "+1.00",
 		"solenoid": "-1.00",
-		"z-position": "-8.0*cm, 0.0*cm",
+		"z-position": "-8.0*cm, 0.00465*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "95nAAvg_10540MeV",
@@ -741,7 +741,7 @@
 	  }
 	}
   },
-  "rgd_fall2023_ds": {
+  "rgd_fall2023_sol-down": {
 	"software_versions": [
 	],
 	"runs": {
@@ -752,7 +752,7 @@
 		"beam_energy": "10547.3",
 		"torus": "-1.00",
 		"solenoid": "-1.00",
-		"z-position": "-3.0*cm, 0.0*cm",
+		"z-position": "-3.0*cm, 0.1*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "50nAAvg_10540MeV",
@@ -765,7 +765,7 @@
 		"beam_energy": "10547.3",
 		"torus": "-1.00",
 		"solenoid": "-1.00",
-		"z-position": "-3.0*cm, 0.0*cm",
+		"z-position": "-3.0*cm, 0.0086*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "130nAAvg_10540MeV",
@@ -778,7 +778,7 @@
 		"beam_energy": "10532.2",
 		"torus": "+1.00",
 		"solenoid": "-1.00",
-		"z-position": "-3.0*cm, 0.0*cm",
+		"z-position": "-3.0*cm, 0.1*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "50nAAvg_10540MeV",
@@ -791,7 +791,7 @@
 		"beam_energy": "10532.2",
 		"torus": "+1.00",
 		"solenoid": "-1.00",
-		"z-position": "-3.0*cm, 0.0*cm",
+		"z-position": "-3.0*cm, 0.0086*cm",
 		"beam_spot": "0.0*mm, 0.0*mm, 0.0*mm, 0.0*mm, 0*deg",
 		"raster": "0.0*cm, 0.0*cm",
 		"background_path": "95nAAvg_10540MeV",
