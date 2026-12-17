@@ -56,8 +56,8 @@
 	<option name="PRINT_EVENT"    value="100" />
 
 
-	<!--  Run Number 11, picked up by digitization routines -->
-	<option name="RUNNO" value="11" />
+	<!--  Run Number picked up by digitization routines -->
+	<option name="RUNNO" value="18305" />
 	<option name="DIGITIZATION_VARIATION"  value="mc2026" />
 
 	<!--  Do not track staff after the downstream shielding -->
