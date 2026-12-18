@@ -59,7 +59,7 @@
 
 	<!--  Run Number 11, picked up by digitization routines -->
     <option name="RUNNO" value="18305" />
-	<option name="DIGITIZATION_VARIATION"  value="rgd_fall2023_mc" />
+	<option name="DIGITIZATION_VARIATION"  value="mc2026" />
 
 	<!--  Do not track staff after the downstream shielding -->
 	<option name="MAX_Z_POS" value="9000"/>
