@@ -266,7 +266,8 @@
   },
   "rgk_winter2023": {
 	"software_versions": [
-	  "gemc/6.1 coatjava/14.1.2"
+	  "gemc/6.1 coatjava/14.1.2",
+	  "gemc/6.2 coatjava/14.1.2"
 	],
 	"runs": {
 	  "19205": {
@@ -296,7 +297,8 @@
   },
   "rgk_spring2024": {
 	"software_versions": [
-	  "gemc/6.1 coatjava/14.1.2"
+	  "gemc/6.1 coatjava/14.1.2",
+	  "gemc/6.2 coatjava/14.1.2"
 	],
 	"runs": {
 	  "19324": {
@@ -378,7 +380,8 @@
   },
   "rge_spring2024_sol": {
 	"software_versions": [
-	  "gemc/6.1 coatjava/14.1.2"
+	  "gemc/6.1 coatjava/14.1.2",
+	  "gemc/6.2 coatjava/14.1.2"
 	],
 	"runs": {
 	  "20458": {
@@ -476,7 +479,8 @@
   },
   "rge_spring2024_liq": {
 	"software_versions": [
-	  "gemc/6.1 coatjava/14.1.2"
+	  "gemc/6.1 coatjava/14.1.2",
+	  "gemc/6.2 coatjava/14.1.2"
 	],
 	"runs": {
 	  "20458": {
@@ -658,7 +662,8 @@
   },
   "rgd_fall2023_liq_sol-up": {
 	"software_versions": [
-	  "gemc/6.1 coatjava/14.1.2"
+	  "gemc/6.1 coatjava/14.1.2",
+	  "gemc/6.2 coatjava/14.1.2"
 	],
 	"runs": {
 	  "18305": {
