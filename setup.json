@@ -748,6 +748,7 @@
   },
   "rgd_fall2023_sol-down": {
 	"software_versions": [
+	  "gemc/6.2 coatjava/14.1.2"
 	],
 	"runs": {
 	  "18339": {
