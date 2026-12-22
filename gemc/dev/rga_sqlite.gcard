@@ -4,8 +4,8 @@
 	<option name="DATABASE" value="clas12.sqlite"/>
 
 	<!-- CLAS12 Setup 	-->
-	<detector name="experiments/clas12/targets/cad/"     factory="CAD"/>
-	<detector name="experiments/clas12/targets/target"   factory="SQLITE"/>
+	<detector name="target_cad"   factory="SQLITECAD"/>
+	<detector name="target"       factory="SQLITE"/>
 
 	<detector name="magnets"      factory="SQLITE"/>
 	<detector name="magnets_cad"  factory="SQLITECAD" />
@@ -20,6 +20,7 @@
 	<detector name="beamline_cad" factory="SQLITECAD"/>
 	<detector name="beamline"     factory="SQLITE"/>
 	<detector name="dc"           factory="SQLITE"/>
+	<detector name="dc_cad"       factory="SQLITECAD"/>
 	<detector name="ftof"         factory="SQLITE"/>
 	<detector name="ec"           factory="SQLITE"/>
 	<detector name="pcal"         factory="SQLITE"/>
@@ -62,7 +63,7 @@
 	<!--  Do not track staff after the downstream shielding -->
 	<option name="MAX_Z_POS" value="9000"/>
 
-	<!--  Time window defined by LUMI_EVENT -->l
+	<!--  Time window defined by LUMI_EVENT -->
 	<option name="LUMI_EVENT"  value="0, 248.5*ns, 4.008*ns" />
 	<!--  Uncomment this (and replace the LUMI_EVENT Above) to simulate 10^35 luminosity beam on a 5cm liquid hydrogen target, use 124K e- / event   -->
 	<!--  Scale accordingly for different target / luminosity  -->
