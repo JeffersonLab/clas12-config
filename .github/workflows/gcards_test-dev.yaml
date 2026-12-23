@@ -7,6 +7,9 @@ on:
     branches: [ dev ] # pushes on `dev` (and merging PRs to `dev`)
   workflow_dispatch: # manual trigger
 
+permissions:
+  contents: read
+
 jobs:
   validation:
     uses: gemc/clas12Tags/.github/workflows/clas12_config_gcards.yml@main
